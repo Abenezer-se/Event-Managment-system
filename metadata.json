@@ -1,0 +1,6 @@
+{
+  "name": "Event Management Platform",
+  "description": "A complete, production-quality event management platform inspired by Luma, featuring event discovery, registration, Chapa payment integration, communities, and real-time management.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
